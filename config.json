@@ -1,0 +1,9 @@
+{
+  "name": "youtube-watcher",
+  "version": "1.0.0",
+  "description": "Automated YouTube browsing, scrolling, and video analysis",
+  "settings": {
+    "enabled": true,
+    "debug": false
+  }
+}
